@@ -1,98 +1,110 @@
 {
   "hse-high-proba": {
     "url": "https://olymp.hse.ru/mmo/",
-    "hash": "a9f63d256ef2d6bfe2cdaf65c70c6a47",
-    "checked_at": "2026-11-16T19:01:12.098736",
+    "hash": "8b9ab2d690c71584de9aca761b39039b",
+    "checked_at": "2026-11-23T20:41:32.888895",
     "status": 200
   },
   "vso-pravo": {
     "url": "https://rsr-olymp.ru/",
     "hash": "acf062cc38801deb1ba0fc55806e2c96",
-    "checked_at": "2026-11-16T19:01:16.346609",
+    "checked_at": "2026-11-23T20:41:38.960334",
     "status": 200
   },
   "lomonosov": {
     "url": "https://olymp.msu.ru",
-    "hash": "ee9ab9af92ca2093682c0b5d6f355865",
-    "checked_at": "2026-11-16T19:01:17.115188",
+    "hash": "5dcaca6f71a23484c3e484b63f683593",
+    "checked_at": "2026-11-23T20:41:39.554772",
     "status": 200
   },
   "spbu": {
     "url": "https://www.olympiada.spbu.ru/",
-    "hash": "80f00703ee89b5fafc594c48bbb2b5bd",
-    "checked_at": "2026-11-16T19:01:19.560785",
+    "hash": "f4721b20327b9d79999918a195e746ba",
+    "checked_at": "2026-11-23T20:41:42.037630",
     "status": 200
   },
   "kutafin": {
     "url": "https://msal.ru/content/abiturientam/olimpiady-i-konkursy/kutafinskaya-olimpiada-shkolnikov-po-pravu/",
-    "hash": "c08296dfca5324ab8aa2e3d100397e1f",
-    "checked_at": "2026-11-16T19:01:21.925835",
+    "hash": "01c80576bab4f4a7d2901335b02e6381",
+    "checked_at": "2026-11-23T20:41:44.023247",
     "status": 200
   },
   "femida": {
     "url": "https://olymp.rgup.ru/",
-    "hash": "12ae2ead9260ce3427fe1b9a8bd60880",
-    "checked_at": "2026-11-16T19:01:23.251884",
+    "hash": "7339689d31b624cc169a638322adb30b",
+    "checked_at": "2026-11-23T20:41:44.992070",
     "status": 200
   },
   "v-mir-prava": {
     "url": "https://olimp.rpa-mu.ru/",
     "hash": "784c716dcfa75c6c053a4ac37b7374ac",
-    "checked_at": "2026-11-16T19:01:24.916811",
+    "checked_at": "2026-11-23T20:41:46.601421",
     "status": 200
   },
   "tolstovsky": {
     "url": "https://olymp.tsput.ru/",
-    "hash": "4b696aea07f7e55d49bdf0037c88b12a",
-    "checked_at": "2026-11-16T19:01:26.198450",
+    "hash": "5d26bf953d6b9d921a1f64a3b4251eaf",
+    "checked_at": "2026-11-23T20:41:47.756244",
     "status": 200
   },
   "mission": {
     "url": "https://www.fa.ru/for-applicants/olympiads/mission/",
-    "hash": "d1869e46d97108bcfbd6ca8aecf351a9",
-    "checked_at": "2026-11-16T19:01:27.967341",
+    "hash": "c0b5e4c6d82aa3d621bce43fd8bf8209",
+    "checked_at": "2026-11-23T20:41:49.101532",
     "status": 200
   },
   "ranepa": {
     "url": "https://www.ranepa.ru/olymp/",
-    "hash": "d3da61d9995f5bb4aaa90873114f802f",
-    "checked_at": "2026-11-16T19:01:50.850086",
+    "hash": "78481f28f091a6b5627ff73044fe98c5",
+    "checked_at": "2026-11-23T20:42:10.683663",
     "status": 200
   },
   "mgimo": {
     "url": "https://olymp.mgimo.ru",
     "hash": "78481f28f091a6b5627ff73044fe98c5",
-    "checked_at": "2026-11-16T19:01:51.563836",
+    "checked_at": "2026-11-23T20:42:12.057947",
     "status": 200
   },
   "uriyu": {
     "url": "https://usla.ru/",
     "hash": "ee768bb7394a70f8555b0e8efd43633c",
-    "checked_at": "2026-11-16T19:01:52.551595",
+    "checked_at": "2026-11-23T20:42:13.036271",
     "status": 202
+  },
+  "mosh": {
+    "url": "https://мош.цпм.рф",
+    "hash": "9b27c1ad8f5de349bd23235ec54d95bf",
+    "checked_at": "2026-11-23T20:42:13.822076",
+    "status": 200
   },
   "pokori-vorobevy": {
     "url": "https://pvg.mk.ru",
-    "hash": "c2cf19d8cb7042b4c7ec9b4a8fe10af7",
-    "checked_at": "2026-11-16T19:02:14.740109",
+    "hash": "9bbf7284ff036bb2550ee020241d32af",
+    "checked_at": "2026-11-23T20:42:14.714345",
     "status": 200
   },
   "vsesibirskaya": {
     "url": "https://rsr-olymp.ru/",
     "hash": "acf062cc38801deb1ba0fc55806e2c96",
-    "checked_at": "2026-11-16T19:02:18.576722",
+    "checked_at": "2026-11-23T20:42:18.322873",
     "status": 200
   },
   "izumrud": {
     "url": "https://urfu.ru/",
-    "hash": "539afd246210f92c6ef38d1521070780",
-    "checked_at": "2026-11-16T19:02:20.005639",
+    "hash": "eda1caeb94846280dbfd8a9c3b9f536e",
+    "checked_at": "2026-11-23T20:42:20.172537",
     "status": 200
   },
   "ormo": {
     "url": "https://www.unn.ru/",
-    "hash": "843dc09ca74f221bb293742de32de5ea",
-    "checked_at": "2026-11-16T19:02:23.653699",
+    "hash": "6af7d927303e5b6d9f0c6acfde4eaf85",
+    "checked_at": "2026-11-23T20:42:23.199027",
+    "status": 200
+  },
+  "okean-znany": {
+    "url": "https://www.dvfu.ru/",
+    "hash": "a3ab2dfe0611b925dc426b38d63364f5",
+    "checked_at": "2026-11-23T20:42:25.765386",
     "status": 200
   }
 }
